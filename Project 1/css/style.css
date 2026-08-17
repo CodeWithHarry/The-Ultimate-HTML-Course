@@ -95,7 +95,7 @@ main section {
 
 /* First Section (hero section) */
 main section:first-of-type {
-    background: url('/img/bg.png') no-repeat center center/cover;
+    background: url('../img/bg.png') no-repeat center center / cover;
     color: white;
     min-height: 60vh;
     display: flex;
